@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0b0b12, #1b1b2b);
+    color: #f5f5f5;
+    padding-top: 110px;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 90px;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.header-icons {
+    position: absolute;
+    left: 20px;
+    display: flex;
+    gap: 12px;
+    z-index: 2000;
+}
+.header-icons a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: 0.3s;
+    font-size: 17px;
+}
+
+/* ICON TRÊN HEADER */
+.header-icons .fb { background: #1877f2; }
+.header-icons .phone { background: #25d366; }
+.header-icons .gmail { background: #d93025; }
+
+/* ICON NỔI */
+.floating-contact .fb { background: #0084ff; }
+
+.header-icons a:hover {
+    background: gold;
+    color: black;
+}
+
+/* TÊN DOANH NGHIỆP */
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: gold;
+    letter-spacing: 3px;
+    animation: glow 2.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px rgba(255,215,0,0.4);
+    }
+    to {
+        text-shadow: 0 0 30px rgba(255,215,0,0.9);
+    }
+}
+
+.header-center a {
+    font-size: 14px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.header-center a:hover {
+    color: gold;
+}
+
+/* LOGO PHẢI */
+.header-logo {
+    position: absolute;
+    right: 20px;
+}
+
+.header-logo img {
+    width: 100px;
+    height:100px;
+    border-radius: 80%;
+    border: 2px solid gold;
+    object-fit: cover;
+}
+
+/* BANNER */
+.banner {
+    height: 420px;
+    background: url("images/banner.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    color: gold;
+    background: rgba(0,0,0,0.55);
+    padding: 25px 60px;
+    border-radius: 20px;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 90px 60px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.products h2 {
+    text-align: center;
+    font-size: 38px;
+    color: gold;
+    margin-bottom: 50px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: rgba(255,255,255,0.06);
+    border-radius: 20px;
+    text-align: center;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.product-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(255,215,0,0.35);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #111;
+    padding: 15px;
+}
+
+.product-card h3 {
+    margin: 15px 0 10px;
+    color: gold;
+}
+
+.product-card p {
+    padding: 0 15px 20px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #aaa;
+    font-size: 14px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+footer p {
+    margin: 6px 0;
+}
+
+/* HOA ANH ĐÀO */
+.sakura span {
+    position: fixed;
+    top: -10%;
+    width: 16px;
+    height: 16px;
+    background: radial-gradient(circle, #ffd6e7 30%, #ff8fb1 70%);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(45deg);
+    animation: fall linear infinite;
+    opacity: 0.85;
+    z-index: 999;
+}
+
+.sakura span:nth-child(1) { left: 5%; animation-duration: 10s; }
+.sakura span:nth-child(2) { left: 15%; animation-duration: 12s; }
+.sakura span:nth-child(3) { left: 25%; animation-duration: 14s; }
+.sakura span:nth-child(4) { left: 35%; animation-duration: 11s; }
+.sakura span:nth-child(5) { left: 45%; animation-duration: 13s; }
+.sakura span:nth-child(6) { left: 55%; animation-duration: 10s; }
+.sakura span:nth-child(7) { left: 65%; animation-duration: 12s; }
+.sakura span:nth-child(8) { left: 75%; animation-duration: 14s; }
+.sakura span:nth-child(9) { left: 85%; animation-duration: 11s; }
+.sakura span:nth-child(10){ left: 95%; animation-duration: 13s; }
+
+@keyframes fall {
+    to {
+        transform: translateY(120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+.floating-contact {
+    position: fixed;
+    right: 20px;
+    bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+}
+
+.floating-contact a {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.floating-contact a:hover {
+    transform: scale(1.15);
+}
+
+/* MÀU */
+.fb { background: #0084ff; }
+.phone { background: #25d366; }
+.gmail { background: #d93025; }
